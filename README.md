@@ -1,5 +1,5 @@
-<img width="1356" height="876" alt="skillsui" src="https://github.com/user-attachments/assets/ea01b330-ee2f-4d64-b204-958e63e24b26" />
-[README.md](https://github.com/user-attachments/files/30516864/README.md)
+
+
 
 # node7-skills
 
@@ -10,8 +10,8 @@
 
 
 
+<img width="1356" height="876" alt="skillsui" src="https://github.com/user-attachments/assets/ea01b330-ee2f-4d64-b204-958e63e24b26" />
 
-![Uploading skillsui.PNG…]()
 
 
 
