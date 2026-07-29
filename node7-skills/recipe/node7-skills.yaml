@@ -1,0 +1,16 @@
+name: node7-skills
+version: 2.0.0
+author: NODE7 Development Studios
+description: Interactive job skills, perks, certifications, activity history, and passive HUD for node7-core.
+
+resources:
+  - resource: oxmysql
+  - resource: node7-core
+  - resource: node7-skills
+
+sql:
+  - recipe/node7-skills.sql
+
+config:
+  - recipe/permissions.cfg
+  - recipe/node7-skills.cfg

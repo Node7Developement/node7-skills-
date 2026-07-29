@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NODE7 Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside id="skills-hud" class="skills-hud" aria-hidden="true">
+        <div class="gold-line"></div>
+        <header class="hud-header">
+            <div>
+                <div id="hud-subtitle" class="eyebrow">JOB PROFICIENCY</div>
+                <div id="hud-title" class="hud-title">NODE7 SKILLS</div>
+            </div>
+            <div id="hud-short" class="skill-seal">SKL</div>
+        </header>
+        <div class="hud-skill-line">
+            <div>
+                <div id="hud-skill-name" class="hud-skill-name">NO ACTIVE SKILL</div>
+                <div id="hud-rank" class="hud-rank">NOVICE</div>
+            </div>
+            <div id="hud-level" class="hud-level">LVL 1</div>
+        </div>
+        <div class="progress-track hud-progress"><span id="hud-progress-fill"></span></div>
+        <div class="hud-xp-line">
+            <span id="hud-xp">0 / 100 XP</span>
+            <span id="hud-change"></span>
+        </div>
+        <div id="hud-next" class="hud-next">NEXT UNLOCK: NONE</div>
+        <footer class="hud-footer">
+            <span id="hud-job">NO JOB</span>
+            <span>NODE7</span>
+        </footer>
+    </aside>
+
+    <section id="skills-menu" class="skills-menu" aria-hidden="true">
+        <div class="menu-shell">
+            <aside class="menu-sidebar">
+                <div class="brand-block">
+                    <div id="menu-subtitle" class="eyebrow">NODE7 SKILLS</div>
+                    <div id="menu-title" class="brand-title">PROFESSION<br>DEVELOPMENT</div>
+                </div>
+
+                <nav id="menu-tabs" class="menu-tabs" aria-label="Skills sections">
+                    <button type="button" class="tab-button active" data-view="overview" data-nav><span>01</span>Overview</button>
+                    <button type="button" class="tab-button" data-view="skills" data-nav><span>02</span>Skills</button>
+                    <button type="button" class="tab-button" data-view="perks" data-nav><span>03</span>Perks</button>
+                    <button type="button" class="tab-button" data-view="certifications" data-nav><span>04</span>Certifications</button>
+                    <button type="button" class="tab-button" data-view="activity" data-nav><span>05</span>Activity</button>
+                    <button type="button" class="tab-button" data-view="settings" data-nav><span>06</span>Settings</button>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <div class="sidebar-stat"><span>AVERAGE LEVEL</span><strong id="sidebar-average">1</strong></div>
+                    <div class="sidebar-stat"><span>TOTAL XP</span><strong id="sidebar-xp">0</strong></div>
+                    <div class="sidebar-help">ESC / B TO CLOSE</div>
+                </div>
+            </aside>
+
+            <main class="menu-main">
+                <header class="menu-header">
+                    <div>
+                        <div id="view-eyebrow" class="eyebrow">PROFESSION RECORD</div>
+                        <h1 id="view-title">Overview</h1>
+                    </div>
+                    <div class="menu-header-actions">
+                        <div id="menu-job" class="job-chip">NO JOB</div>
+                        <button id="refresh-button" type="button" class="icon-button" title="Refresh" aria-label="Refresh skills" data-nav>↻</button>
+                        <button id="close-button" type="button" class="icon-button close-button" title="Close" aria-label="Close skills" data-nav>×</button>
+                    </div>
+                </header>
+
+                <div class="menu-rule"><span></span></div>
+                <section id="view-content" class="view-content" aria-live="polite"></section>
+            </main>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
