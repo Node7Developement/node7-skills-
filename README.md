@@ -1,3 +1,4 @@
+<img width="1356" height="876" alt="skillsui" src="https://github.com/user-attachments/assets/ea01b330-ee2f-4d64-b204-958e63e24b26" />
 [README.md](https://github.com/user-attachments/files/30516864/README.md)
 
 # node7-skills
@@ -5,9 +6,34 @@
 
 
 
+
+
+
+
+
+![Uploading skillsui.PNG…]()
+
+
+
+
 <img width="454" height="341" alt="skills" src="https://github.com/user-attachments/assets/10a36ddd-d8fb-4707-a161-62b64c514624" />
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![Uploading skillsui.PNG…]()
 
 Standalone profession progression for `node7-core`. This resource does not modify the core.
 
